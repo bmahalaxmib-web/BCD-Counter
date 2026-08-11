@@ -1,0 +1,17 @@
+----------------------------------------
+          BCD COUNTER TEST
+----------------------------------------
+TIME=36 ns  | BCD = 01 | DECIMAL = 01
+TIME=196 ns | BCD = 09 | DECIMAL = 09
+TIME=216 ns | BCD = 10 | DECIMAL = 10
+TIME=396 ns | BCD = 19 | DECIMAL = 19
+TIME=416 ns | BCD = 20 | DECIMAL = 20
+TIME=996 ns | BCD = 49 | DECIMAL = 49
+TIME=1016 ns | BCD = 50 | DECIMAL = 50
+TIME=1796 ns | BCD = 89 | DECIMAL = 89
+TIME=1816 ns | BCD = 90 | DECIMAL = 90
+TIME=1996 ns | BCD = 99 | DECIMAL = 99
+TIME=2016 ns | BCD = 00 | ROLLOVER CHECK
+----------------------------------------
+       SIMULATION COMPLETE
+----------------------------------------
